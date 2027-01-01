@@ -19,6 +19,16 @@ Information Technology professional (**B.Sc. in Information Systems**) with **10
 
 ---
 
+### Featured Public Projects
+
+| Project | Tech Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **Company Asset Management & Audit Tracking System** | `Laravel 13` · `PHP 8.4+` · `MySQL 8` · `Spatie RBAC & Activitylog` · `DomPDF` · `PHPUnit 12` | White-label enterprise asset platform with automated depreciation, bulk QR printing, live camera QR auditing, digitally signed BAST PDFs, audit trail, Excel/PDF exports, and green CI. | [Live Demo](https://asset-demo.iyoygraphy.com) · [Source](https://github.com/iyoygraphy/asset-management-system) |
+| **Warehouse Inventory & Camera Barcode Scanner** | `Laravel 13` · `PHP 8.4+` · `MySQL 8` · `JsBarcode` · `html5-qrcode` · `PHPUnit 12` | Multi-warehouse inventory platform enforcing strict no-negative-stock rules, camera/USB/Bluetooth scanning, inter-warehouse transfers, Stock Opname, COGS valuation, and green CI. | [Live Demo](https://warehouse-demo.iyoygraphy.com) · [Source](https://github.com/iyoygraphy/warehouse-inventory-system) |
+| **IT Helpdesk & Asset Incident REST API** | `Laravel 13` · `PHP 8.3+` · `Sanctum` · `OpenAPI 3.0` · `Swagger UI` · `PHPUnit 12` · `Pint` | Production-ready REST API with Sanctum bearer auth, RBAC policies, internal agent notes, SLA deadline engine, filtering/pagination, rate limiting, Swagger UI at `/docs`, and green CI. | [Source](https://github.com/iyoygraphy/it-helpdesk-api) · [OpenAPI](https://github.com/iyoygraphy/it-helpdesk-api/blob/main/public/docs/openapi.yaml) |
+| **Rumah Aizah — 3D Family Life-Sim RPG** | `Three.js` · `React 19` · `TypeScript` · `PWA Offline` · `Capacitor APK` | Offline 3D family life-simulation RPG built for my daughter Aizah: procedural organic characters, A* pathfinding, day/night & weather cycles, IndexedDB-cached Indonesian TTS, and automated Android APK CI build. | [Source](https://github.com/iyoygraphy/threejs-family-life-sim-rpg) |
+
+---
 ### Experience & Key Systems
 
 - **IT Infrastructure & Web Systems Specialist — PT. Cosmar** *(Apr 2024 – Present · South Tangerang)*
