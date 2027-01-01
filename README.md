@@ -12,7 +12,7 @@ Tangerang, Banten, Indonesia
 
 Information Technology professional (**B.Sc. in Information Systems**) with **10+ years of experience** engineering internal web ecosystems, administering enterprise server and network infrastructure, and driving manufacturing operations, PPIC forecasting, and costing analytics.
 
-- **Fullstack Engineering:** End-to-end business web systems built with PHP 8.3+, Laravel 13, CodeIgniter, MySQL 8, REST APIs, Progressive Web Apps (PWA), RBAC, and automated cron jobs.
+- **Fullstack Engineering:** End-to-end business web systems built with PHP 8.4+, Laravel 13, CodeIgniter, MySQL 8, REST APIs, Progressive Web Apps (PWA), RBAC, and automated cron jobs.
 - **IT Infrastructure:** Cloud hosting & domains, Accurate ERP accounting servers, MikroTik routing & firewall, IP PBX telephony, CCTV, and industrial SCADA / HMI / PLC systems.
 - **Data, PPIC & Costing:** Advanced Microsoft Excel modeling, VBA Macros, demand forecasting, buffer-stock optimization, and COGS/pricing analytics across 17+ manufacturing brands.
 - **UI/UX & Visual Identity:** Operator dashboards, design systems, industrial vector icon kits, and brand identity collateral.
