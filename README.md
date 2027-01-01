@@ -19,15 +19,6 @@ Information Technology professional (**B.Sc. in Information Systems**) with **10
 
 ---
 
-### Flagship Digital Products (Live Demos)
-
-| Product | Tech Stack | Highlights | Demo |
-| :--- | :--- | :--- | :--- |
-| **Company Asset Management & Audit Tracking System** | `Laravel 13` · `PHP 8.3+` · `MySQL 8` · `Spatie RBAC & Activitylog` · `Yajra DataTables` · `DomPDF` · `PHPUnit 12` | White-label enterprise asset platform with automated depreciation, bulk QR sticker printing, live camera QR auditing, digitally signed handover PDFs (BAST), full audit trail, and Excel/PDF exports. | [Live Demo](https://asset-demo.iyoygraphy.com) |
-| **Warehouse Inventory & Camera Barcode Scanner** | `Laravel 13` · `PHP 8.4+` · `MySQL 8` · `JsBarcode` · `QRCode` · `html5-qrcode` · `PHPUnit 12` | Multi-warehouse inventory platform with strict no-negative-stock rules, camera/USB/Bluetooth barcode scanning, inter-warehouse transfers, Stock Opname workflows, COGS valuation, and auditable movement reports. | [Live Demo](https://warehouse-demo.iyoygraphy.com) |
-
----
-
 ### Experience & Key Systems
 
 - **IT Infrastructure & Web Systems Specialist — PT. Cosmar** *(Apr 2024 – Present · South Tangerang)*
