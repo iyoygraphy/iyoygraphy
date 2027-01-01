@@ -1,7 +1,7 @@
 # Hi, I'm Arnadzhir Rio Oktawan, S.Kom
 
-**Fullstack Web Developer · IT Infrastructure · Data & Costing**  
-Tangerang, Banten, Indonesia (BSD / Greater Jakarta)
+**Fullstack Web Developer · IT Infrastructure**  
+Tangerang, Banten, Indonesia
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-iyoygraphy.com-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://iyoygraphy.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fiyoygraphy-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iyoygraphy)
